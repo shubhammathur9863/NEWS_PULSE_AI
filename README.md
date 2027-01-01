@@ -1,6 +1,10 @@
 # NEWS_PULSE_AI
-
 *Feel the Pulse. Understand the World.*
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://newspulse-intelligence.streamlit.app/)
+
+**Explore the interactive news intelligence dashboard:**  
+https://newspulse-intelligence.streamlit.app/
 
 ### Multilingual AI-Powered News Intelligence Platform
 
